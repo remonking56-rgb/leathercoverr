@@ -1373,7 +1373,103 @@ document.querySelectorAll('.hero-video').forEach(video => {
 </div>
 
   </div>  
-</section>  <section class="section" id="colors">  
+</section> 
+<section class="outfit-colors-section" dir="rtl">
+  <div class="wrap">
+
+    <div class="section-title">
+      <div class="eyebrow">12 COLORS • YOUR STYLE</div>
+      <h2>حذاء واحد.. 12 لونًا لإطلالات مختلفة</h2>
+      <p>
+        اختار اللون اللي يناسب لبسك، وغيّر شكل حذائك
+        بتغيير الكفر الخارجي فقط.
+      </p>
+    </div>
+
+    <figure class="outfit-colors-figure">
+      <img
+        src="images/color-outfits.jpg"
+        alt="Leather Cover R - 12 لونًا لتنسيق الحذاء مع الملابس"
+        loading="lazy"
+      >
+      <figcaption>
+        12 لونًا.. وإطلالات لا تنتهي
+      </figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<style>
+.outfit-colors-section {
+  padding: 55px 0;
+  border-top: 1px solid #29231c;
+  background: linear-gradient(
+    180deg,
+    #090909,
+    #111,
+    #090909
+  );
+}
+
+.outfit-colors-section .section-title {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.outfit-colors-section h2 {
+  color: #f5f3ef;
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+
+.outfit-colors-section .section-title p {
+  color: #aaa;
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.9;
+}
+
+.outfit-colors-figure {
+  width: min(760px, 100%);
+  margin: auto;
+  padding: 10px;
+  background: #151515;
+  border: 1px solid #4b3c28;
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(0,0,0,.35);
+}
+
+.outfit-colors-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 7px;
+}
+
+.outfit-colors-figure figcaption {
+  color: #c5a477;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 12px 4px 3px;
+}
+
+@media (max-width: 700px) {
+  .outfit-colors-section {
+    padding: 38px 0;
+  }
+
+  .outfit-colors-figure {
+    padding: 6px;
+  }
+
+  .outfit-colors-section h2 {
+    font-size: 23px;
+  }
+}
+</style>
+  <section class="section" id="colors">  
   <div class="wrap">  <div class="section-title">  
   <div class="eyebrow">YOUR STYLE YOUR COLOR</div>  
   <h2 data-t="colorsTitle">اختار ألوان الكفرات</h2>  
