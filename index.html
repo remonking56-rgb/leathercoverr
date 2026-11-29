@@ -2226,7 +2226,150 @@ document.addEventListener("dragstart", function(e) {
 </script> </section> 
   </div>
 </section>
-<footer class="premium-footer" dir="rtl">
+
+<!-- LEATHER COVER R - SUGGESTIONS -->
+
+<style>
+.suggestions-section {
+  direction: rtl;
+  text-align: center;
+  max-width: 520px;
+  margin: 35px auto;
+  padding: 20px;
+  font-family: Tahoma, sans-serif;
+}
+
+.suggestions-toggle {
+  width: 100%;
+  padding: 16px;
+  background: #090909;
+  color: #c5a477;
+  border: 1px solid #c5a477;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.suggestions-toggle:hover {
+  background: #191919;
+}
+
+.suggestions-content {
+  display: none;
+  margin-top: 12px;
+  padding: 20px;
+  background: #090909;
+  border: 1px solid #c5a477;
+  border-radius: 6px;
+}
+
+.suggestions-content.open {
+  display: block;
+}
+
+.suggestions-content p {
+  color: #ddd;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.suggestions-content select,
+.suggestions-content textarea,
+.suggestions-content input {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 8px 0;
+  padding: 13px;
+  background: #171717;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 5px;
+  font-family: Tahoma;
+}
+
+.suggestions-content button.send-suggestion {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  background: #c5a477;
+  color: #090909;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#suggestionStatus {
+  color: #c5a477;
+}
+</style>
+
+<div class="suggestions-section">
+
+  <button
+    type="button"
+    class="suggestions-toggle"
+    onclick="
+      var box = document.getElementById('suggestionsContent');
+      box.classList.toggle('open');
+      this.setAttribute('aria-expanded', box.classList.contains('open'));
+    "
+    aria-expanded="false"
+  >
+    رأيك يهمنا ❤️
+    <span>▼</span>
+  </button>
+
+  <div class="suggestions-content" id="suggestionsContent">
+
+    <p>
+      ساعدنا نطور LEATHER COVER R.
+      شاركنا رأيك واقتراحاتك.
+    </p>
+
+    <form
+      action="https://script.google.com/macros/s/AKfycbwUp_O81yFXEP1T0XTFOgLks8yVkyRbbO3KqYZJalIgxHcXXhMmgFjILYkOa-I1q-1Ggg/exec"
+      method="POST"
+      target="suggestionFrame"
+      onsubmit="document.getElementById('suggestionStatus').textContent='جاري إرسال اقتراحك...';"
+    >
+
+      <select name="category" required>
+        <option value="">اختر نوع الاقتراح</option>
+        <option value="تطوير المنتج">تطوير المنتج</option>
+        <option value="ألوان جديدة">اقتراح ألوان جديدة</option>
+        <option value="تطوير الكافر">تطوير الكافر الخارجي</option>
+        <option value="تطوير الموقع">تطوير الموقع</option>
+        <option value="اقتراح آخر">اقتراح آخر</option>
+      </select>
+
+      <textarea
+        name="suggestion"
+        rows="5"
+        placeholder="اكتب اقتراحك هنا..."
+        required
+      ></textarea>
+
+      <button class="send-suggestion" type="submit">
+        إرسال الاقتراح
+      </button>
+
+    </form>
+
+    <iframe
+      name="suggestionFrame"
+      id="suggestionFrame"
+      style="display:none"
+    ></iframe>
+
+    <p id="suggestionStatus"></p>
+
+  </div>
+</div>
+
+<!-- END SUGGESTIONS -->
+ <footer class="premium-footer" dir="rtl">
   <a href="faq.html" class="faq-footer-btn">
     الأسئلة الشائعة
     <span>FAQ</span>
