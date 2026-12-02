@@ -2186,8 +2186,8 @@ document.getElementById("orderForm").addEventListener("submit",function(event) {
   const address = document.getElementById("address").value.trim();  
   const notes = document.getElementById("notes").value.trim();  
   const customColor = document.getElementById("customColor").value.trim();  
-  
-  const paymentValue = document.querySelector(  
+ const discountCode = document.getElementById("discountCode").value.trim();
+  const paymentValue = document.querySelector( 
     'input[name="payment"]:checked'  
   ).value;  
   
@@ -2209,6 +2209,7 @@ ${t("payment")}: ${paymentText}
 ${t("city")}: ${city}  
 ${t("address")}: ${address}  
 ${t("notes")}: ${notes || t("noNotes")}  
+كود الخصم: ${discountCode || "لا يوجد"}
   
 ${t("confirm")}`;  
   
